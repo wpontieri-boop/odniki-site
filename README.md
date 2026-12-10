@@ -22,3 +22,6 @@ Mudanças de DNS devem preservar registros não relacionados, especialmente e-ma
 - Adicionar aviso de privacidade antes de habilitar formulários.
 - Ajustar conteúdo e imagens conforme aprovação dos sócios.
 - Desenvolver loja separadamente da landing.
+
+## Imagem editorial da landing V2
+Hero com fotografia de mulher usando armação preta. Fonte da imagem: Unsplash, identificador `photo-1513673054901-2b5f51551112`, arquivo local `assets/odniki-mulher-oculos.webp`; uso comercial permitido pela licença da Unsplash, mas antes de campanhas publicitárias com uma pessoa identificável conferir eventuais direitos de imagem/model release. A fotografia ilustra a proposta; não indica modelo de armação efetivamente à venda na ODNIKI.
